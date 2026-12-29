@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-105 -107 210 214" fill="none">
+ <defs>
+  <linearGradient id="edge" x1=".15" y1=".12" x2=".72" y2=".97">
+    <stop stop-color="#eaffff"/><stop offset=".16" stop-color="#8df7ff"/><stop offset=".25" stop-color="#2f49bd"/><stop offset=".39" stop-color="#f2ddff"/><stop offset=".52" stop-color="#e895ff"/><stop offset=".67" stop-color="#705fff"/><stop offset=".88" stop-color="#94f8ff"/><stop offset="1" stop-color="white"/>
+  </linearGradient>
+  <linearGradient id="p" x1=".23" y1=".07" x2=".86" y2=".89">
+    <stop stop-color="#5345db"/><stop offset=".23" stop-color="#efc7ff"/><stop offset=".35" stop-color="#fff"/><stop offset=".45" stop-color="#9ef5ff"/><stop offset=".54" stop-color="#5389f0"/><stop offset=".7" stop-color="#262372"/><stop offset=".82" stop-color="#191948"/><stop offset=".96" stop-color="#7159df"/><stop offset="1" stop-color="#d496ff"/>
+  </linearGradient>
+  <linearGradient id="a" x1=".0" y1=".4" x2=".9" y2=".63">
+    <stop stop-color="white"/><stop offset=".19" stop-color="#e6afff"/><stop offset=".44" stop-color="#8453fe"/><stop offset=".65" stop-color="#a9b4fc"/><stop offset=".7" stop-color="white"/><stop offset=".86" stop-color="#61e9ff"/><stop offset="1" stop-color="#464ec4"/>
+  </linearGradient>
+  <linearGradient id="b" x1=".13" y1="1" x2=".66" y2=".05">
+    <stop stop-color="#1f2098"/><stop offset=".32" stop-color="#4935b5"/><stop offset=".46" stop-color="#ff88ec"/><stop offset=".52" stop-color="#fff5ff"/><stop offset=".72" stop-color="#a09af7"/><stop offset="1" stop-color="#3a34a4"/>
+  </linearGradient>
+  <linearGradient id="c" x1=".49" y1="0" x2=".68" y2="1">
+    <stop stop-color="#4782ff"/><stop offset=".15" stop-color="#2f2577"/><stop offset=".31" stop-color="#ab85ff"/><stop offset=".42" stop-color="#ebceff"/><stop offset=".45" stop-color="white"/><stop offset=".59" stop-color="#88afff"/><stop offset=".77" stop-color="#3735ba"/><stop offset=".9" stop-color="#97ecfc"/><stop offset="1" stop-color="#ecfeff"/>
+  </linearGradient>
+ </defs>
+ <path d="M-4-94Q0-111 4-94C16-26 24-18 93-4Q108 0 93 4C24 16 16 26 4 94Q0 111-4 94C-16 26-24 18-93 4Q-108 0-93-4C-24-18-16-26-4-94Z" fill="url(#p)" stroke="url(#edge)" stroke-width="3"/>
+ <path d="M0-99Q3-65 1-32C0-8 21-8 45-6L97 0C23-18 15-23 0-99Z" fill="url(#a)"/>
+ <path d="M-98 0Q-43-4-30-2C-3 0 2 2 1 25Q0 69 0 99C-14 25-23 14-98 0Z" fill="url(#b)"/>
+ <path d="M0 99Q0 37 2 19C4 0 36 6 97 0C32 10 15 25 0 99Z" fill="url(#c)"/>
+ <path d="M-97 0C-26-13-12-34-1-96Q-10-33-20-22Q-34-7-97 0ZM3 80Q12 20 52 14Q15 27 3 80Z" fill="#fff" opacity=".95"/>
+ <path d="M-75-3Q-7-13-3-75Q-15-13-75-3" fill="#544bf7"/><path d="M-26 0Q0-3 0-29Q4 1 31 0Q0 2 0 36Q0 2-26 0" fill="white"/>
+</svg>
